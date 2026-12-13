@@ -1,0 +1,25 @@
+# Datos crudos (demasiado grandes para GitHub)
+data/
+
+# Credenciales y secretos
+creds
+.env
+*.env
+profiles.yml
+
+# Entornos virtuales de Python
+venv/
+.venv/
+path/
+
+# Python
+__pycache__/
+*.pyc
+
+# dbt
+target/
+dbt_packages/
+logs/
+
+# macOS
+.DS_Store
